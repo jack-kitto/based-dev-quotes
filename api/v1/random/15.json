@@ -1,17 +1,17 @@
 {
-  "text": "Every successful entrepreneur has a story that starts with 'I had no idea what I was doing.'",
+  "text": "Your most important feature request is the one users haven't asked for yet, but would change their life if it existed.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business",
-    "entrepreneur"
+    "users",
+    "product"
   ],
   "tags": [
-    "beginner",
-    "courage"
+    "feature-requests",
+    "insight"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-every-successful-entrepreneur-has",
+  "id": "based-your-most-important-feature",
   "source": "Community sourced"
 }

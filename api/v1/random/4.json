@@ -1,16 +1,16 @@
 {
-  "text": "The best thing about building for yourself: no stakeholder meetings. The worst: you are the stakeholder.",
+  "text": "Your biggest growth comes from your biggest failures. Embrace them.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "indie-hacker"
+    "wisdom"
   ],
   "tags": [
-    "solo",
-    "self-management"
+    "failure",
+    "growth"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-the-best-thing-about",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-your-biggest-growth-comes",
   "source": "Community sourced"
 }

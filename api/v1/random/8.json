@@ -1,16 +1,17 @@
 {
-  "text": "The user who submits a bug report with screenshots and steps to reproduce is worth their weight in gold.",
+  "text": "Every 'easy' feature request is just code someone else doesn't have to write.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "users"
+    "users",
+    "engineering"
   ],
   "tags": [
-    "bug-reports",
-    "quality"
+    "feature-requests",
+    "complexity"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "based-the-user-who-submits",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-every-easy-feature-request",
   "source": "Community sourced"
 }

@@ -1,17 +1,17 @@
 {
-  "text": "The best SaaS teams are the ones where engineers talk to customers monthly. Not yearly. Monthly.",
+  "text": "Legacy code is just code that nobody has the courage to delete yet.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "saas"
+    "engineering"
   ],
   "tags": [
-    "engineering",
-    "customers"
+    "legacy",
+    "courage"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-saas-teams",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-legacy-code-is-just",
   "source": "Community sourced",
-  "_generated_at": "2026-11-29T05:57:11.616716+00:00"
+  "_generated_at": "2026-11-30T06:36:47.891492+00:00"
 }

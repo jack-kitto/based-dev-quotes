@@ -1,17 +1,17 @@
 {
-  "text": "The best way to understand user needs is to be your own user for a week. You'll discover things no survey would tell you.",
+  "text": "You can't refactor what you can't read. You can't read what you can't understand. Start there.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "users",
-    "product"
+    "engineering",
+    "wisdom"
   ],
   "tags": [
-    "dogfooding",
-    "research"
+    "refactoring",
+    "understanding"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-the-best-way-to-566",
+  "id": "based-you-cant-refactor-what",
   "source": "Community sourced"
 }

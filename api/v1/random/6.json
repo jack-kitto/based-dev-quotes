@@ -1,17 +1,16 @@
 {
-  "text": "The most important property of a program is whether it accomplishes the intention of its user.",
-  "author": "C.A.R. Hoare",
-  "author_slug": "hoare",
+  "text": "Your best customers aren't the ones who pay the most. They're the ones who stay the longest and tell others.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "engineering",
-    "wisdom"
+    "saas"
   ],
   "tags": [
-    "intention",
-    "purpose"
+    "customers",
+    "retention"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "hoare-the-most-important-property",
+  "spiciness": 2,
+  "id": "based-your-best-customers-arent",
   "source": "Community sourced"
 }
