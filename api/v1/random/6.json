@@ -1,16 +1,17 @@
 {
-  "text": "Your best customers aren't the ones who pay the most. They're the ones who stay the longest and tell others.",
+  "text": "A pixel-perfect mockup of a broken flow is still a broken flow.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "saas"
+    "design",
+    "product"
   ],
   "tags": [
-    "customers",
-    "retention"
+    "ux",
+    "mockups"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-your-best-customers-arent",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-a-pixelperfect-mockup-of",
   "source": "Community sourced"
 }

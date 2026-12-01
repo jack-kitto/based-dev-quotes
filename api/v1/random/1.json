@@ -1,16 +1,16 @@
 {
-  "text": "The best growth comes from solving a problem so well that people tell their friends.",
+  "text": "If you're reading productivity books instead of doing the work, you're procrastinating with extra steps.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "productivity"
   ],
   "tags": [
-    "growth",
-    "satisfaction"
+    "procrastination",
+    "action"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-growth-comes",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-if-youre-reading-productivity",
   "source": "Community sourced"
 }

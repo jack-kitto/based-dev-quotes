@@ -1,16 +1,16 @@
 {
-  "text": "The best time to add logging is before you need it. The second best time is during the incident you're having.",
+  "text": "The best competitive advantage is speed. Big companies can't move fast. You can.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering"
+    "business"
   ],
   "tags": [
-    "logging",
-    "proactive"
+    "speed",
+    "advantage"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-the-best-time-to-789",
+  "id": "based-the-best-competitive-advantage",
   "source": "Community sourced"
 }
