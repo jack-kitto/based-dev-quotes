@@ -1,17 +1,16 @@
 {
-  "text": "Simplicity is a prerequisite for reliability.",
-  "author": "Edsger W. Dijkstra",
-  "author_slug": "dijkstra",
+  "text": "Brand awareness is what you measure when you can't measure anything useful.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "engineering",
-    "wisdom"
+    "marketing"
   ],
   "tags": [
-    "simplicity",
-    "reliability"
+    "branding",
+    "metrics"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "dijkstra-simplicity-is-a-prerequisite",
+  "grug_level": 4,
+  "spiciness": 4,
+  "id": "based-brand-awareness-is-what",
   "source": "Community sourced"
 }

@@ -1,17 +1,16 @@
 {
-  "text": "Your CI pipeline should be faster than your coffee break. If it's not, optimize it.",
+  "text": "The best business book is the one that makes you stop reading and start building.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "devops"
+    "business"
   ],
   "tags": [
-    "ci",
-    "speed"
+    "books",
+    "action"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-ci-pipeline-should",
+  "id": "based-the-best-business-book",
   "source": "Community sourced"
 }

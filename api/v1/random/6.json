@@ -1,17 +1,16 @@
 {
-  "text": "A pixel-perfect mockup of a broken flow is still a broken flow.",
+  "text": "The best way to understand your customer is to become your customer. Use your own product.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design",
-    "product"
+    "business"
   ],
   "tags": [
-    "ux",
-    "mockups"
+    "dogfooding",
+    "understanding"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-a-pixelperfect-mockup-of",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-the-best-way-to-1027",
   "source": "Community sourced"
 }

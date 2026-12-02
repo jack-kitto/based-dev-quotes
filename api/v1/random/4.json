@@ -1,16 +1,16 @@
 {
-  "text": "The best time to think about mobile design is before you start designing. Not after the desktop version is done.",
+  "text": "The best error handling is the kind that never fires. The second best is the kind that fires with a helpful message.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design"
+    "engineering"
   ],
   "tags": [
-    "mobile",
-    "responsive"
+    "error-handling",
+    "resilience"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-the-best-time-to-447",
+  "id": "based-the-best-error-handling",
   "source": "Community sourced"
 }
