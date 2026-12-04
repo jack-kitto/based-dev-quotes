@@ -1,18 +1,19 @@
 {
-  "id": "im-in-this-picture",
-  "text": "The code you wrote 6 months ago might as well have been written by someone else. And that someone was an idiot.",
-  "author": "Unknown",
-  "author_slug": "unknown",
-  "source": "Programming folklore",
+  "id": "hofstadter-law",
+  "text": "It always takes longer than you expect, even when you take into account Hofstadter's Law.",
+  "author": "Douglas Hofstadter",
+  "author_slug": "hofstadter",
+  "source": "Gödel, Escher, Bach, 1979",
   "categories": [
     "funny",
     "suffering"
   ],
   "tags": [
-    "legacy-code",
-    "past-self",
-    "humility"
+    "estimation",
+    "time",
+    "recursive",
+    "classic"
   ],
-  "grug_level": 5,
-  "spiciness": 2
+  "grug_level": 3,
+  "spiciness": 1
 }

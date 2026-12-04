@@ -1,17 +1,17 @@
 {
-  "text": "Your tools should serve you, not the other way around. If a tool adds complexity, replace it.",
+  "text": "Every SaaS should have a 'quick start' that takes 5 minutes. If your quick start takes 30 minutes, you've lost everyone.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "productivity"
+    "saas"
   ],
   "tags": [
-    "tools",
-    "simplicity"
+    "quick-start",
+    "onboarding"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-tools-should-serve",
+  "id": "based-every-saas-should-have",
   "source": "Community sourced",
-  "_generated_at": "2026-12-02T20:25:24.413956+00:00"
+  "_generated_at": "2026-12-04T00:00:06.604115+00:00"
 }

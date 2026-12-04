@@ -1,16 +1,16 @@
 {
-  "text": "The indie hacker's greatest superpower isn't coding. It's the ability to make decisions without asking permission.",
+  "text": "Your brand isn't what you say it is. It's what Google says it is. And what Reddit says. And what that one angry customer says.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "indie-hacker"
+    "marketing"
   ],
   "tags": [
-    "decision-making",
-    "autonomy"
+    "brand",
+    "reputation"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-indie-hackers-greatest",
+  "spiciness": 3,
+  "id": "based-your-brand-isnt-what",
   "source": "Community sourced"
 }

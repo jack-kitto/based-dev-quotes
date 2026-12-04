@@ -1,16 +1,18 @@
 {
-  "text": "The best error handling is the kind that never fires. The second best is the kind that fires with a helpful message.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "impostor-syndrome-real",
+  "text": "Impostor syndrome: where you're mass mass worried you're a fraud, surrounded by mass mass people who also think they're frauds.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Dev Twitter",
   "categories": [
-    "engineering"
+    "funny",
+    "career"
   ],
   "tags": [
-    "error-handling",
-    "resilience"
+    "impostor-syndrome",
+    "feelings",
+    "industry"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-error-handling",
-  "source": "Community sourced"
+  "grug_level": 4,
+  "spiciness": 1
 }

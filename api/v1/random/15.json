@@ -1,17 +1,18 @@
 {
-  "text": "A function that does one thing well is worth a thousand functions that do everything poorly.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "torvalds-good-taste",
+  "text": "I think that 'good taste' is much more about the ability to see and understand that simplicity — and to prefer it over cleverness.",
+  "author": "Linus Torvalds",
+  "author_slug": "torvalds",
+  "source": "TED Interview, 2016",
   "categories": [
-    "engineering",
-    "wisdom"
+    "wisdom",
+    "complexity"
   ],
   "tags": [
-    "functions",
-    "single-responsibility"
+    "simplicity",
+    "taste",
+    "design"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "based-a-function-that-does",
-  "source": "Community sourced"
+  "spiciness": 1
 }
