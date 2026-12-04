@@ -1,17 +1,18 @@
 {
-  "text": "Every SaaS should have a 'quick start' that takes 5 minutes. If your quick start takes 30 minutes, you've lost everyone.",
-  "author": "based",
-  "author_slug": "based",
+  "text": "Programs must be written for people to read, and only incidentally for machines to execute.",
+  "author": "Harold Abelson",
+  "author_slug": "abelson",
   "categories": [
-    "saas"
+    "engineering",
+    "wisdom"
   ],
   "tags": [
-    "quick-start",
-    "onboarding"
+    "readability",
+    "clarity"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-every-saas-should-have",
+  "spiciness": 1,
+  "id": "abelson-programs-must-be-written",
   "source": "Community sourced",
-  "_generated_at": "2026-12-04T00:00:06.604115+00:00"
+  "_generated_at": "2026-12-04T13:24:48.287348+00:00"
 }

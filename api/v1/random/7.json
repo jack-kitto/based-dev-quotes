@@ -1,16 +1,17 @@
 {
-  "text": "Your brand isn't what you say it is. It's what Google says it is. And what Reddit says. And what that one angry customer says.",
+  "text": "Requirements are like nose hair: everyone has them, nobody wants to see them, and they keep growing.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "marketing"
+    "users",
+    "shitpost"
   ],
   "tags": [
-    "brand",
-    "reputation"
+    "requirements",
+    "scope"
   ],
-  "grug_level": 3,
-  "spiciness": 3,
-  "id": "based-your-brand-isnt-what",
+  "grug_level": 4,
+  "spiciness": 4,
+  "id": "based-requirements-are-like-nose",
   "source": "Community sourced"
 }

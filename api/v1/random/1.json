@@ -1,17 +1,17 @@
 {
-  "text": "Time management is really just priority management. If everything is a priority, nothing is.",
-  "author": "based",
-  "author_slug": "based",
+  "text": "Innovation is saying no to a thousand things.",
+  "author": "Steve Jobs",
+  "author_slug": "jobs",
   "categories": [
-    "productivity",
+    "business",
     "wisdom"
   ],
   "tags": [
-    "priorities",
+    "innovation",
     "focus"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-time-management-is-really",
+  "spiciness": 1,
+  "id": "jobs-innovation-is-saying-no",
   "source": "Community sourced"
 }
