@@ -1,16 +1,20 @@
 {
-  "text": "Success usually comes to those who are too busy to be looking for it.",
-  "author": "Henry David Thoreau",
-  "author_slug": "thoreau",
+  "id": "agile-is-dead",
+  "text": "We tried agile. We tried scrum. We tried kanban. We tried SAFe. Turns out the problem was never the methodology.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Dev Twitter",
   "categories": [
-    "wisdom"
+    "funny",
+    "suffering",
+    "shitpost"
   ],
   "tags": [
-    "success",
-    "busyness"
+    "agile",
+    "scrum",
+    "methodology",
+    "management"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "thoreau-success-usually-comes-to",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 4
 }

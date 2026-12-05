@@ -1,16 +1,16 @@
 {
-  "text": "Every framework is somebody's way of saying 'I disagree with how you write code' and then charging you for the privilege.",
+  "text": "Your startup's biggest asset is your ability to learn faster than your competitors.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering"
+    "entrepreneur"
   ],
   "tags": [
-    "frameworks",
-    "opinion"
+    "learning",
+    "speed"
   ],
-  "grug_level": 4,
-  "spiciness": 4,
-  "id": "based-every-framework-is-somebodys",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-your-startups-biggest-asset",
   "source": "Community sourced"
 }

@@ -1,16 +1,16 @@
 {
-  "text": "Unit tests don't prevent bugs. They prevent the specific bugs you anticipated. Production finds the rest.",
+  "text": "The best thing about building for yourself: no stakeholder meetings. The worst: you are the stakeholder.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering"
+    "indie-hacker"
   ],
   "tags": [
-    "testing",
-    "reality"
+    "solo",
+    "self-management"
   ],
   "grug_level": 4,
   "spiciness": 3,
-  "id": "based-unit-tests-dont-prevent",
+  "id": "based-the-best-thing-about",
   "source": "Community sourced"
 }

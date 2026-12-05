@@ -1,16 +1,18 @@
 {
-  "text": "GraphQL is what happens when you tell frontend developers they can have exactly what they want. They want everything.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "yegge-done",
+  "text": "The most important thing in software engineering is not which tools or methodologies you use. It's finishing the damn thing.",
+  "author": "Steve Yegge",
+  "author_slug": "yegge",
+  "source": "Various blog posts",
   "categories": [
-    "engineering"
+    "shipping",
+    "wisdom"
   ],
   "tags": [
-    "graphql",
-    "frontend"
+    "finishing",
+    "shipping",
+    "pragmatism"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-graphql-is-what-happens",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 2
 }

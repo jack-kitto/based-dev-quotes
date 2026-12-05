@@ -1,18 +1,17 @@
 {
-  "text": "Programs must be written for people to read, and only incidentally for machines to execute.",
-  "author": "Harold Abelson",
-  "author_slug": "abelson",
+  "text": "White space isn't wasted space. It's breathing room for your content.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "engineering",
-    "wisdom"
+    "design"
   ],
   "tags": [
-    "readability",
-    "clarity"
+    "whitespace",
+    "breathing-room"
   ],
   "grug_level": 3,
   "spiciness": 1,
-  "id": "abelson-programs-must-be-written",
+  "id": "based-white-space-isnt-wasted",
   "source": "Community sourced",
-  "_generated_at": "2026-12-04T13:24:48.287348+00:00"
+  "_generated_at": "2026-12-05T06:23:02.107257+00:00"
 }
