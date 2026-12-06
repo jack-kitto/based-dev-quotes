@@ -1,17 +1,17 @@
 {
-  "text": "White space isn't wasted space. It's breathing room for your content.",
+  "text": "The best SaaS feature is the one your users create themselves. Build tools, not features.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design"
+    "saas"
   ],
   "tags": [
-    "whitespace",
-    "breathing-room"
+    "platform",
+    "extensibility"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "based-white-space-isnt-wasted",
+  "spiciness": 2,
+  "id": "based-the-best-saas-feature-532",
   "source": "Community sourced",
-  "_generated_at": "2026-12-05T06:23:02.107257+00:00"
+  "_generated_at": "2026-12-06T06:08:03.356919+00:00"
 }

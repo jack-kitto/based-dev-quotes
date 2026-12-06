@@ -1,17 +1,16 @@
 {
-  "text": "Hardware: the parts of a computer system that can be kicked.",
+  "text": "The best way to recover from failure is to start something new immediately. Don't let the failure define you.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "shitpost"
+    "business"
   ],
   "tags": [
-    "hardware",
-    "humor"
+    "failure",
+    "resilience"
   ],
-  "grug_level": 2,
-  "spiciness": 1,
-  "id": "based-hardware-the-parts-of",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-the-best-way-to-860",
   "source": "Community sourced"
 }

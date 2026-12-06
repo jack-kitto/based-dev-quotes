@@ -1,16 +1,16 @@
 {
-  "text": "The best thing about building for yourself: no stakeholder meetings. The worst: you are the stakeholder.",
+  "text": "The best indie projects are the ones you'd use even if nobody else did.",
   "author": "based",
   "author_slug": "based",
   "categories": [
     "indie-hacker"
   ],
   "tags": [
-    "solo",
-    "self-management"
+    "dogfooding",
+    "passion"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-the-best-thing-about",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-the-best-indie-projects",
   "source": "Community sourced"
 }

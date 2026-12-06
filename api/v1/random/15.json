@@ -1,17 +1,16 @@
 {
-  "text": "Every Junior Dev: 'I'll just use a regex for this.' Every Senior Dev: 'I'll just use a regex for this.' Every Staff Dev: 'I'll just use a regex for this.' None of them have learned.",
+  "text": "The difference between spam and marketing is whether the recipient asked for it.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "shitpost"
+    "marketing"
   ],
   "tags": [
-    "regex",
-    "learning"
+    "spam",
+    "consent"
   ],
-  "grug_level": 4,
+  "grug_level": 3,
   "spiciness": 2,
-  "id": "based-every-junior-dev-ill",
+  "id": "based-the-difference-between-spam",
   "source": "Community sourced"
 }

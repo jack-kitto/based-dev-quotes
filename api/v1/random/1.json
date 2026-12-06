@@ -1,16 +1,17 @@
 {
-  "text": "The best content is the content that helps someone solve a problem they've been struggling with.",
-  "author": "based",
-  "author_slug": "based",
+  "text": "The only way to go fast is to go well.",
+  "author": "Robert C. Martin",
+  "author_slug": "martin",
   "categories": [
-    "marketing"
+    "engineering",
+    "wisdom"
   ],
   "tags": [
-    "content",
-    "helpfulness"
+    "speed",
+    "quality"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-content-is",
+  "spiciness": 1,
+  "id": "martin-the-only-way-to",
   "source": "Community sourced"
 }
