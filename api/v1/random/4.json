@@ -1,17 +1,16 @@
 {
-  "id": "10x-developer",
-  "text": "A 10x developer is someone who makes 5 other developers 2x more productive. Not someone who writes 10x more code.",
-  "author": "Unknown",
-  "author_slug": "unknown",
-  "source": "Dev Twitter / HN discourse",
+  "id": "hickey-design-like-coding",
+  "text": "Design is not making a UML diagram. Design is about taking things apart in such a way that they can be put back together.",
+  "author": "Rich Hickey",
+  "author_slug": "hickey",
+  "source": "Design, Composition, and Performance, 2013",
   "categories": [
-    "wisdom",
-    "career"
+    "wisdom"
   ],
   "tags": [
-    "10x",
-    "teamwork",
-    "productivity"
+    "design",
+    "decomposition",
+    "architecture"
   ],
   "grug_level": 3,
   "spiciness": 2
