@@ -1,16 +1,16 @@
 {
-  "text": "The best time to raise prices is when you're afraid to. The second best time is always.",
+  "text": "The best SaaS integrations are the ones that feel native. Not bolted on. Native.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "saas"
   ],
   "tags": [
-    "pricing",
-    "courage"
+    "integrations",
+    "native"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-the-best-time-to-412",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-the-best-saas-integrations",
   "source": "Community sourced"
 }

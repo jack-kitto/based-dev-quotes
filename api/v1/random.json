@@ -1,17 +1,18 @@
 {
-  "text": "The best way to get promoted is to do the job you want, not the job you have. But don't do it for free.",
+  "text": "Every design is a wireframe until someone puts a gradient on it.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "productivity"
+    "design",
+    "shitpost"
   ],
   "tags": [
-    "career",
-    "promotion"
+    "wireframe",
+    "gradients"
   ],
   "grug_level": 3,
-  "spiciness": 3,
-  "id": "based-the-best-way-to-486",
+  "spiciness": 2,
+  "id": "based-every-design-is-a",
   "source": "Community sourced",
-  "_generated_at": "2026-12-08T10:01:40.450838+00:00"
+  "_generated_at": "2026-12-09T09:59:45.260982+00:00"
 }

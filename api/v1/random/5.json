@@ -1,16 +1,16 @@
 {
-  "text": "Every 'add more whitespace' suggestion is just 'I don't know how to fix this content' with better PR.",
+  "text": "Your newsletter is your most valuable marketing asset. Build it before you need it.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design"
+    "marketing"
   ],
   "tags": [
-    "whitespace",
-    "shitpost"
+    "newsletter",
+    "asset"
   ],
   "grug_level": 3,
-  "spiciness": 3,
-  "id": "based-every-add-more-whitespace",
+  "spiciness": 2,
+  "id": "based-your-newsletter-is-your",
   "source": "Community sourced"
 }

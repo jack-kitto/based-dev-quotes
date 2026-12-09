@@ -1,16 +1,17 @@
 {
-  "text": "Your database is your system's memory. Treat it with respect. Backup it. Index it. Never let it forget.",
+  "text": "A function that does one thing well is worth a thousand functions that do everything poorly.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering"
+    "engineering",
+    "wisdom"
   ],
   "tags": [
-    "database",
-    "reliability"
+    "functions",
+    "single-responsibility"
   ],
   "grug_level": 3,
   "spiciness": 1,
-  "id": "based-your-database-is-your",
+  "id": "based-a-function-that-does",
   "source": "Community sourced"
 }
