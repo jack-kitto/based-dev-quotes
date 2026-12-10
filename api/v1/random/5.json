@@ -1,16 +1,17 @@
 {
-  "text": "Your newsletter is your most valuable marketing asset. Build it before you need it.",
+  "text": "Compounding works for businesses the same way it works for interest. Small, consistent improvements beat moonshot pivots every time.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "marketing"
+    "business",
+    "wisdom"
   ],
   "tags": [
-    "newsletter",
-    "asset"
+    "compounding",
+    "improvement"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-newsletter-is-your",
+  "id": "based-compounding-works-for-businesses",
   "source": "Community sourced"
 }
