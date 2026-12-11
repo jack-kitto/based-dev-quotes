@@ -1,16 +1,16 @@
 {
-  "text": "Churn is the silent killer. You can celebrate new customers all day, but if the bucket has holes, you're just wasting water.",
+  "text": "Your customer's journey doesn't end at the sale. It starts there.",
   "author": "based",
   "author_slug": "based",
   "categories": [
     "business"
   ],
   "tags": [
-    "churn",
+    "customer-journey",
     "retention"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-churn-is-the-silent",
+  "id": "based-your-customers-journey-doesnt",
   "source": "Community sourced"
 }

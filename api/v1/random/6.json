@@ -1,16 +1,17 @@
 {
-  "text": "The best content is the content that teaches something. Not the content that sells something.",
+  "text": "The best time management trick is realizing you can't manage time. You can only manage yourself.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "marketing"
+    "productivity",
+    "wisdom"
   ],
   "tags": [
-    "content",
-    "teaching"
+    "time-management",
+    "self-management"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-the-best-content-is-905",
+  "id": "based-the-best-time-management",
   "source": "Community sourced"
 }
