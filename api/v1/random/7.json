@@ -1,16 +1,18 @@
 {
-  "text": "Your customer's journey doesn't end at the sale. It starts there.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "product-nobody-wants",
+  "text": "Nothing is more devastating to a startup than building something nobody wants. And nothing is more common.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Startup culture",
   "categories": [
-    "business"
+    "founder",
+    "suffering"
   ],
   "tags": [
-    "customer-journey",
-    "retention"
+    "product-market-fit",
+    "validation",
+    "failure"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-your-customers-journey-doesnt",
-  "source": "Community sourced"
+  "spiciness": 2
 }

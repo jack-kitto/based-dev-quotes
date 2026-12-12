@@ -1,17 +1,17 @@
 {
-  "text": "The best error message is the one that never appears. The second best tells me what I did wrong, not what the code did wrong.",
+  "text": "If your users aren't inviting others, your product isn't good enough. Viral growth starts with genuine satisfaction.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "design"
+    "users",
+    "product"
   ],
   "tags": [
-    "error-messages",
-    "ux"
+    "virality",
+    "satisfaction"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-the-best-error-message",
+  "id": "based-if-your-users-arent",
   "source": "Community sourced"
 }
