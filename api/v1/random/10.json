@@ -1,16 +1,16 @@
 {
-  "text": "Your brand isn't what you say it is. It's what Google says it is. And what Reddit says. And what that one angry customer says.",
+  "text": "The best indie hack is the one you can maintain alone for 3 years. If it needs a team, it's not an indie hack.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "marketing"
+    "indie-hacker"
   ],
   "tags": [
-    "brand",
-    "reputation"
+    "sustainability",
+    "maintenance"
   ],
   "grug_level": 3,
-  "spiciness": 3,
-  "id": "based-your-brand-isnt-what",
+  "spiciness": 2,
+  "id": "based-the-best-indie-hack",
   "source": "Community sourced"
 }

@@ -1,17 +1,18 @@
 {
-  "text": "If your users aren't inviting others, your product isn't good enough. Viral growth starts with genuine satisfaction.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "date-time-horror",
+  "text": "If you think you understand time zones, you don't understand time zones.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Falsehoods Programmers Believe About Time",
   "categories": [
-    "users",
-    "product"
+    "funny",
+    "suffering"
   ],
   "tags": [
-    "virality",
-    "satisfaction"
+    "timezones",
+    "datetime",
+    "falsehoods"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-if-your-users-arent",
-  "source": "Community sourced"
+  "grug_level": 4,
+  "spiciness": 2
 }

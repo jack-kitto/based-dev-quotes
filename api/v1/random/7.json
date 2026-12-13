@@ -1,18 +1,16 @@
 {
-  "id": "product-nobody-wants",
-  "text": "Nothing is more devastating to a startup than building something nobody wants. And nothing is more common.",
-  "author": "Unknown",
-  "author_slug": "unknown",
-  "source": "Startup culture",
+  "text": "The best revenge is massive success.",
+  "author": "Frank Sinatra",
+  "author_slug": "sinatra",
   "categories": [
-    "founder",
-    "suffering"
+    "wisdom"
   ],
   "tags": [
-    "product-market-fit",
-    "validation",
-    "failure"
+    "success",
+    "motivation"
   ],
   "grug_level": 3,
-  "spiciness": 2
+  "spiciness": 1,
+  "id": "sinatra-the-best-revenge-is",
+  "source": "Community sourced"
 }

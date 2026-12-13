@@ -1,17 +1,16 @@
 {
-  "text": "Every business starts with one person who decided to stop asking for permission.",
+  "text": "Every time you write a comment explaining 'why', a senior dev somewhere nods. Every time you write a comment explaining 'what', a senior dev somewhere drinks.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business",
-    "entrepreneur"
+    "engineering"
   ],
   "tags": [
-    "permission",
-    "courage"
+    "comments",
+    "documentation"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-every-business-starts-with",
+  "spiciness": 3,
+  "id": "based-every-time-you-write",
   "source": "Community sourced"
 }

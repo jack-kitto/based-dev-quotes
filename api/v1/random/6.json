@@ -1,17 +1,16 @@
 {
-  "text": "The best career advice is: nobody is coming to save you. You have to build your own thing.",
+  "text": "Your dashboard should answer questions, not display charts. If you have to interpret it, it's failing.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "productivity",
-    "wisdom"
+    "business"
   ],
   "tags": [
-    "career",
-    "self-reliance"
+    "dashboard",
+    "clarity"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-the-best-career-advice",
+  "id": "based-your-dashboard-should-answer",
   "source": "Community sourced"
 }
