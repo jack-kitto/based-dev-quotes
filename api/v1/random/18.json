@@ -1,17 +1,16 @@
 {
-  "text": "The worst kind of technical debt is the kind you don't know you have.",
+  "text": "Your first product taught you everything. Your second product teaches you what actually matters.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "wisdom"
+    "indie-hacker"
   ],
   "tags": [
-    "tech-debt",
-    "hidden"
+    "learning",
+    "iteration"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-the-worst-kind-of",
+  "id": "based-your-first-product-taught",
   "source": "Community sourced"
 }

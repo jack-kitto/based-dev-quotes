@@ -1,16 +1,17 @@
 {
-  "text": "The best revenge is massive success.",
-  "author": "Frank Sinatra",
-  "author_slug": "sinatra",
+  "text": "The best way to learn is to teach. The best way to teach is to build something that explains itself.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "wisdom"
+    "productivity",
+    "engineering"
   ],
   "tags": [
-    "success",
-    "motivation"
+    "learning",
+    "teaching"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "sinatra-the-best-revenge-is",
+  "spiciness": 2,
+  "id": "based-the-best-way-to-491",
   "source": "Community sourced"
 }

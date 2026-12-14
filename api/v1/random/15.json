@@ -1,16 +1,16 @@
 {
-  "text": "Your marketing should tell a story. Not features. Not benefits. A story. People remember stories.",
+  "text": "Every system has a bottleneck. Find it. Fix it. Then find the next one.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "marketing"
+    "engineering"
   ],
   "tags": [
-    "storytelling",
-    "memorable"
+    "bottleneck",
+    "optimization"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-marketing-should-tell",
+  "id": "based-every-system-has-a",
   "source": "Community sourced"
 }

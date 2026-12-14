@@ -1,16 +1,18 @@
 {
-  "text": "The best indie hack is the one you can maintain alone for 3 years. If it needs a team, it's not an indie hack.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "rubber-duck-debugging",
+  "text": "The most effective debugging tool is still careful thought, coupled with judiciously placed print statements. Or yelling at a rubber duck.",
+  "author": "Unknown (extended from Kernighan)",
+  "author_slug": "unknown",
+  "source": "Programming folklore",
   "categories": [
-    "indie-hacker"
+    "funny",
+    "debugging"
   ],
   "tags": [
-    "sustainability",
-    "maintenance"
+    "rubber-duck",
+    "debugging",
+    "print-statements"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-indie-hack",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 1
 }

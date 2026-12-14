@@ -1,16 +1,16 @@
 {
-  "text": "Your dashboard should answer questions, not display charts. If you have to interpret it, it's failing.",
+  "text": "Every bug has a root cause. Find it. Don't just fix the symptom.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "engineering"
   ],
   "tags": [
-    "dashboard",
-    "clarity"
+    "bugs",
+    "root-cause"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-dashboard-should-answer",
+  "id": "based-every-bug-has-a",
   "source": "Community sourced"
 }
