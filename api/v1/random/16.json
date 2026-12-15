@@ -1,16 +1,18 @@
 {
-  "text": "The best time to think about revenue is on day one. Not 'someday.' Not 'after we launch.' Day one.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "hickey-simple-easy",
+  "text": "Simple is not easy. Easy is near to our capabilities. Simple is about lack of interleaving. They are completely orthogonal.",
+  "author": "Rich Hickey",
+  "author_slug": "hickey",
+  "source": "Simple Made Easy, Strange Loop 2011",
   "categories": [
-    "business"
+    "wisdom",
+    "complexity"
   ],
   "tags": [
-    "revenue",
-    "planning"
+    "simplicity",
+    "complexity",
+    "design"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-time-to-718",
-  "source": "Community sourced"
+  "spiciness": 1
 }

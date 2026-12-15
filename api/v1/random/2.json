@@ -1,17 +1,18 @@
 {
-  "text": "Post-mortems are like therapy: everyone feels better afterward, but nothing actually changes.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "audience-first",
+  "text": "Build the audience before you build the product. Selling to strangers is hard mode.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Indie hacker wisdom",
   "categories": [
-    "engineering",
-    "devops"
+    "indie-hacker",
+    "founder"
   ],
   "tags": [
-    "post-mortem",
-    "improvement"
+    "audience",
+    "marketing",
+    "distribution"
   ],
-  "grug_level": 4,
-  "spiciness": 4,
-  "id": "based-postmortems-are-like-therapy",
-  "source": "Community sourced"
+  "grug_level": 3,
+  "spiciness": 2
 }

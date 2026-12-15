@@ -1,16 +1,19 @@
 {
-  "text": "Your microservices aren't microservices. They're just modules that hate each other and communicate via HTTP.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "thompson-unix-c",
+  "text": "When in doubt, use brute force.",
+  "author": "Ken Thompson",
+  "author_slug": "thompson",
+  "source": "Unix philosophy",
   "categories": [
-    "engineering"
+    "wisdom",
+    "grug",
+    "unix"
   ],
   "tags": [
-    "microservices",
-    "architecture"
+    "brute-force",
+    "pragmatism",
+    "simplicity"
   ],
-  "grug_level": 4,
-  "spiciness": 4,
-  "id": "based-your-microservices-arent-microservices",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 2
 }

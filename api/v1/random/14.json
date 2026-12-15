@@ -1,19 +1,16 @@
 {
-  "id": "mcilroy-unix-philosophy",
-  "text": "This is the Unix philosophy: Write programs that do one thing and do it well. Write programs to work together. Write programs to handle text streams, because that is a universal interface.",
-  "author": "Doug McIlroy",
-  "author_slug": "mcilroy",
-  "source": "Bell System Technical Journal, 1978",
+  "text": "Your most powerful marketing asset is a customer who genuinely loves what you built.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "unix",
-    "wisdom"
+    "marketing"
   ],
   "tags": [
-    "unix",
-    "philosophy",
-    "simplicity",
-    "classic"
+    "customers",
+    "advocacy"
   ],
   "grug_level": 3,
-  "spiciness": 1
+  "spiciness": 1,
+  "id": "based-your-most-powerful-marketing",
+  "source": "Community sourced"
 }
