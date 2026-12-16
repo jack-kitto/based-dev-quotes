@@ -1,16 +1,19 @@
 {
-  "text": "Your most powerful marketing asset is a customer who genuinely loves what you built.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "yaml-indentation",
+  "text": "YAML: where your entire infrastructure can be brought down by a single misplaced space.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "DevOps folklore",
   "categories": [
-    "marketing"
+    "funny",
+    "suffering"
   ],
   "tags": [
-    "customers",
-    "advocacy"
+    "yaml",
+    "indentation",
+    "devops",
+    "config"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "based-your-most-powerful-marketing",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 2
 }

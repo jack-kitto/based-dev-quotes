@@ -1,18 +1,16 @@
 {
-  "id": "hickey-simple-easy",
-  "text": "Simple is not easy. Easy is near to our capabilities. Simple is about lack of interleaving. They are completely orthogonal.",
-  "author": "Rich Hickey",
-  "author_slug": "hickey",
-  "source": "Simple Made Easy, Strange Loop 2011",
+  "text": "If you're waiting for motivation, you'll be waiting forever. Motivation follows action, not the other way around.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "wisdom",
-    "complexity"
+    "productivity"
   ],
   "tags": [
-    "simplicity",
-    "complexity",
-    "design"
+    "motivation",
+    "action"
   ],
   "grug_level": 3,
-  "spiciness": 1
+  "spiciness": 2,
+  "id": "based-if-youre-waiting-for",
+  "source": "Community sourced"
 }

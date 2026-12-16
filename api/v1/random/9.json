@@ -1,16 +1,18 @@
 {
-  "id": "pike-data-dominates",
-  "text": "Data dominates. If you've chosen the right data structures and organized things well, the algorithms will almost always be self-evident.",
-  "author": "Rob Pike",
-  "author_slug": "pike",
-  "source": "Notes on Programming in C, 1989",
+  "id": "patio11-salary-negotiation",
+  "text": "Don't call yourself a programmer. Call yourself something that sounds like you make or save the company money.",
+  "author": "Patrick McKenzie (patio11)",
+  "author_slug": "patio11",
+  "source": "Don't Call Yourself a Programmer, 2011",
   "categories": [
-    "wisdom"
+    "career",
+    "indie-hacker"
   ],
   "tags": [
-    "data-structures",
-    "design"
+    "career",
+    "positioning",
+    "salary"
   ],
   "grug_level": 3,
-  "spiciness": 1
+  "spiciness": 2
 }

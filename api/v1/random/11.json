@@ -1,16 +1,18 @@
 {
-  "text": "The best way to build trust is to be honest. Even when it hurts.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "torvalds-talk-is-cheap",
+  "text": "Talk is cheap. Show me the code.",
+  "author": "Linus Torvalds",
+  "author_slug": "torvalds",
+  "source": "Linux Kernel Mailing List, 2000",
   "categories": [
-    "marketing"
+    "shipping",
+    "wisdom"
   ],
   "tags": [
-    "trust",
-    "honesty"
+    "shipping",
+    "action",
+    "classic"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "based-the-best-way-to-948",
-  "source": "Community sourced"
+  "grug_level": 4,
+  "spiciness": 2
 }

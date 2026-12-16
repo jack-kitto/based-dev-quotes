@@ -1,16 +1,17 @@
 {
-  "text": "Your side project is a sandbox. Play in it. Break things. Try weird ideas. That's the point.",
+  "text": "Every SaaS should have an API. Every API should have docs. Every docs page should have examples.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "indie-hacker"
+    "saas",
+    "engineering"
   ],
   "tags": [
-    "side-projects",
-    "experimentation"
+    "api",
+    "documentation"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-your-side-project-is",
+  "spiciness": 1,
+  "id": "based-every-saas-should-have-542",
   "source": "Community sourced"
 }
