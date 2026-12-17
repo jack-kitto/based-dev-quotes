@@ -1,16 +1,16 @@
 {
-  "text": "Your indie project's first 100 users are the hardest. The next 900 are easier. Focus on the first 100.",
+  "text": "Your blog is your best salesperson. It works 24/7, never complains, and never asks for a raise.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "indie-hacker"
+    "marketing"
   ],
   "tags": [
-    "early-users",
-    "focus"
+    "blog",
+    "sales"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-indie-projects-first",
+  "id": "based-your-blog-is-your",
   "source": "Community sourced"
 }

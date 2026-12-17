@@ -1,16 +1,16 @@
 {
-  "text": "Pricing is a feature. Charge more than you think and deliver more than you promised.",
-  "author": "based",
-  "author_slug": "based",
+  "text": "In the middle of difficulty lies opportunity.",
+  "author": "Albert Einstein",
+  "author_slug": "einstein",
   "categories": [
-    "business"
+    "wisdom"
   ],
   "tags": [
-    "pricing",
-    "value"
+    "difficulty",
+    "opportunity"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-pricing-is-a-feature",
+  "spiciness": 1,
+  "id": "einstein-in-the-middle-of",
   "source": "Community sourced"
 }

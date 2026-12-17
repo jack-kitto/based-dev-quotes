@@ -1,18 +1,16 @@
 {
-  "id": "patio11-salary-negotiation",
-  "text": "Don't call yourself a programmer. Call yourself something that sounds like you make or save the company money.",
-  "author": "Patrick McKenzie (patio11)",
-  "author_slug": "patio11",
-  "source": "Don't Call Yourself a Programmer, 2011",
+  "text": "The way to get started is to quit talking and begin doing.",
+  "author": "Walt Disney",
+  "author_slug": "disney",
   "categories": [
-    "career",
-    "indie-hacker"
+    "wisdom"
   ],
   "tags": [
-    "career",
-    "positioning",
-    "salary"
+    "action",
+    "starting"
   ],
   "grug_level": 3,
-  "spiciness": 2
+  "spiciness": 1,
+  "id": "disney-the-way-to-get",
+  "source": "Community sourced"
 }
