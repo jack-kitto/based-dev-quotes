@@ -1,16 +1,19 @@
 {
-  "text": "In the middle of difficulty lies opportunity.",
-  "author": "Albert Einstein",
-  "author_slug": "einstein",
+  "id": "java-sufficiently-smart",
+  "text": "There are only two kinds of languages: the ones people complain about and the ones nobody uses.",
+  "author": "Bjarne Stroustrup",
+  "author_slug": "stroustrup",
+  "source": "The Design and Evolution of C++",
   "categories": [
-    "wisdom"
+    "funny",
+    "wisdom",
+    "tools"
   ],
   "tags": [
-    "difficulty",
-    "opportunity"
+    "languages",
+    "complaints",
+    "classic"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "einstein-in-the-middle-of",
-  "source": "Community sourced"
+  "grug_level": 2,
+  "spiciness": 2
 }

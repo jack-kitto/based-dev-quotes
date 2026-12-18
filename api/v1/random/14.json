@@ -1,17 +1,16 @@
 {
-  "text": "If your onboarding needs a tutorial, your onboarding has failed.",
+  "text": "The best features are the ones you don't build. Every feature adds maintenance burden.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "saas",
     "product"
   ],
   "tags": [
-    "onboarding",
-    "ux"
+    "features",
+    "simplicity"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-if-your-onboarding-needs",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-the-best-features-are",
   "source": "Community sourced"
 }

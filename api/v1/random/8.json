@@ -1,17 +1,19 @@
 {
-  "text": "Your growth rate matters less than your retention rate. A leaky bucket can't be filled.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "scope-creep",
+  "text": "Client: 'Can you just add one small feature?' Narrator: It was not, in fact, a small feature.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Freelancer folklore",
   "categories": [
-    "business",
-    "saas"
+    "funny",
+    "suffering",
+    "indie-hacker"
   ],
   "tags": [
-    "growth",
-    "retention"
+    "scope-creep",
+    "clients",
+    "freelancing"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-your-growth-rate-matters",
-  "source": "Community sourced"
+  "grug_level": 4,
+  "spiciness": 2
 }

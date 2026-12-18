@@ -1,17 +1,17 @@
 {
-  "text": "Your business is a machine. Build it to run without you.",
+  "text": "If your error logs are empty, your logging is broken. Errors happen. Capture them.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "engineering"
   ],
   "tags": [
-    "automation",
-    "leverage"
+    "logging",
+    "errors"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-business-is-a",
+  "id": "based-if-your-error-logs",
   "source": "Community sourced",
-  "_generated_at": "2026-12-17T04:53:01.627898+00:00"
+  "_generated_at": "2026-12-18T04:13:44.861517+00:00"
 }

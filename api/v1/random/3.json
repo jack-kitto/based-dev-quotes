@@ -1,17 +1,16 @@
 {
-  "text": "Batch your shallow work. Protect your deep work. Ignore everything else.",
-  "author": "based",
-  "author_slug": "based",
+  "text": "Creativity is just connecting things.",
+  "author": "Steve Jobs",
+  "author_slug": "jobs",
   "categories": [
-    "productivity",
     "wisdom"
   ],
   "tags": [
-    "deep-work",
-    "focus"
+    "creativity",
+    "connections"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-batch-your-shallow-work",
+  "spiciness": 1,
+  "id": "jobs-creativity-is-just-connecting",
   "source": "Community sourced"
 }
