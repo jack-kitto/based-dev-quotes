@@ -1,18 +1,17 @@
 {
-  "id": "yegge-done",
-  "text": "The most important thing in software engineering is not which tools or methodologies you use. It's finishing the damn thing.",
-  "author": "Steve Yegge",
-  "author_slug": "yegge",
-  "source": "Various blog posts",
+  "text": "The best marketing ROI is a product people can't shut up about. Everything else is diminishing returns.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "shipping",
-    "wisdom"
+    "marketing",
+    "business"
   ],
   "tags": [
-    "finishing",
-    "shipping",
-    "pragmatism"
+    "roi",
+    "word-of-mouth"
   ],
-  "grug_level": 5,
-  "spiciness": 2
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-the-best-marketing-roi",
+  "source": "Community sourced"
 }

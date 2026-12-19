@@ -1,17 +1,18 @@
 {
-  "text": "If your error logs are empty, your logging is broken. Errors happen. Capture them.",
+  "text": "The best color palette for a SaaS is your brand color plus gray. Everything else is decoration.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering"
+    "design",
+    "saas"
   ],
   "tags": [
-    "logging",
-    "errors"
+    "color",
+    "simplicity"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-if-your-error-logs",
+  "id": "based-the-best-color-palette",
   "source": "Community sourced",
-  "_generated_at": "2026-12-18T04:13:44.861517+00:00"
+  "_generated_at": "2026-12-19T04:07:45.796924+00:00"
 }
