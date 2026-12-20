@@ -1,16 +1,17 @@
 {
-  "text": "Your first hire should be someone who's good at the thing you're worst at.",
+  "text": "There are 10 types of people in the world: those who understand binary and those who don't. And those who expected base-3.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "engineering",
+    "shitpost"
   ],
   "tags": [
-    "hiring",
-    "complementary"
+    "binary",
+    "jokes"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-your-first-hire-should",
+  "grug_level": 2,
+  "spiciness": 1,
+  "id": "based-there-are-10-types",
   "source": "Community sourced"
 }

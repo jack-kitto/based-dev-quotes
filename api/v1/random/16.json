@@ -1,16 +1,17 @@
 {
-  "text": "Your habits shape your future. Choose them wisely.",
+  "text": "It's not a bug. It's an undocumented feature.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "productivity"
+    "engineering",
+    "shitpost"
   ],
   "tags": [
-    "habits",
-    "future"
+    "bugs",
+    "features"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "based-your-habits-shape-your",
+  "spiciness": 2,
+  "id": "based-its-not-a-bug",
   "source": "Community sourced"
 }
