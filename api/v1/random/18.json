@@ -1,18 +1,18 @@
 {
-  "id": "torvalds-talk-is-cheap",
-  "text": "Talk is cheap. Show me the code.",
-  "author": "Linus Torvalds",
-  "author_slug": "torvalds",
-  "source": "Linux Kernel Mailing List, 2000",
+  "id": "rm-rf-solution",
+  "text": "Sometimes the most productive thing you can do is delete everything and start with a clear head. But maybe git stash first.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Programming folklore",
   "categories": [
-    "shipping",
-    "wisdom"
+    "funny",
+    "shipping"
   ],
   "tags": [
-    "shipping",
-    "action",
-    "classic"
+    "deletion",
+    "restart",
+    "git"
   ],
-  "grug_level": 4,
+  "grug_level": 5,
   "spiciness": 2
 }

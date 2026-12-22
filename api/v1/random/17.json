@@ -1,16 +1,17 @@
 {
-  "text": "The best time to fire someone is immediately after you've decided you need to. Every day you wait costs you.",
+  "text": "Done is better than perfect. But also: good is better than done-but-broken.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "productivity",
+    "wisdom"
   ],
   "tags": [
-    "hiring",
-    "firing"
+    "shipping",
+    "quality"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-the-best-time-to-596",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-done-is-better-than",
   "source": "Community sourced"
 }

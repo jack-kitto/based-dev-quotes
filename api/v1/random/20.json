@@ -1,16 +1,18 @@
 {
-  "text": "Innovation without execution is hallucination.",
-  "author": "Thomas Edison",
-  "author_slug": "edison",
+  "id": "sandi-metz-wrong-abstraction",
+  "text": "Duplication is far cheaper than the wrong abstraction.",
+  "author": "Sandi Metz",
+  "author_slug": "metz",
+  "source": "The Wrong Abstraction, 2016",
   "categories": [
-    "business"
+    "wisdom",
+    "complexity"
   ],
   "tags": [
-    "innovation",
-    "execution"
+    "abstraction",
+    "duplication",
+    "simplicity"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "edison-innovation-without-execution-is",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 3
 }
