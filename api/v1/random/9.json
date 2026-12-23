@@ -1,16 +1,16 @@
 {
-  "text": "Your focus is a finite resource. Spend it on what matters.",
+  "text": "Your growth should be organic, not forced. Forced growth breaks things.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "productivity"
+    "business"
   ],
   "tags": [
-    "focus",
-    "resource"
+    "growth",
+    "organic"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "based-your-focus-is-a",
+  "spiciness": 2,
+  "id": "based-your-growth-should-be",
   "source": "Community sourced"
 }
