@@ -1,16 +1,18 @@
 {
-  "text": "The best architecture is the one that lets you swap out any component without the rest of the system noticing.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "full-stack-pain",
+  "text": "'Full-stack developer' is just a polite way of saying 'we couldn't afford to hire two people.'",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Dev Twitter",
   "categories": [
-    "engineering"
+    "funny",
+    "career"
   ],
   "tags": [
-    "architecture",
-    "modularity"
+    "full-stack",
+    "hiring",
+    "startups"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-architecture-is-619",
-  "source": "Community sourced"
+  "grug_level": 4,
+  "spiciness": 3
 }

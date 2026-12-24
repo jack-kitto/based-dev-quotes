@@ -1,17 +1,17 @@
 {
-  "text": "Debugging is detective work. You look for clues, form theories, and test them. Sometimes the culprit is you.",
+  "text": "If you ask users what they want, they'll say a faster horse. Your job is to build the car.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "shitpost"
+    "users",
+    "product"
   ],
   "tags": [
-    "debugging",
-    "self-awareness"
+    "users",
+    "innovation"
   ],
   "grug_level": 3,
-  "spiciness": 3,
-  "id": "based-debugging-is-detective-work",
+  "spiciness": 2,
+  "id": "based-if-you-ask-users",
   "source": "Community sourced"
 }

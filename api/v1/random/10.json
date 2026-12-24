@@ -1,16 +1,20 @@
 {
-  "text": "MRR is just a fancy way of saying 'people are paying us.' The fancy part matters less than the paying.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "kubernetes-yaml",
+  "text": "Kubernetes: transforming the simple act of running a program into a 2000-line YAML existential crisis.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Dev Twitter",
   "categories": [
-    "saas"
+    "funny",
+    "shitpost",
+    "complexity"
   ],
   "tags": [
-    "mrr",
-    "revenue"
+    "kubernetes",
+    "yaml",
+    "devops",
+    "over-engineering"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-mrr-is-just-a",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 4
 }

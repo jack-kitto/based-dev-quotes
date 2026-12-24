@@ -1,17 +1,16 @@
 {
-  "text": "The best time to raise prices is when your customers say 'that's it?' when you tell them the price.",
+  "text": "The most dangerous thing in the world is a programmer who thinks they understand security.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "indie-hacker",
-    "business"
+    "engineering"
   ],
   "tags": [
-    "pricing",
-    "value"
+    "security",
+    "humility"
   ],
   "grug_level": 4,
   "spiciness": 3,
-  "id": "based-the-best-time-to-660",
+  "id": "based-the-most-dangerous-thing",
   "source": "Community sourced"
 }
