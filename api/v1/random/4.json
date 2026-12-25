@@ -1,18 +1,17 @@
 {
-  "id": "full-stack-pain",
-  "text": "'Full-stack developer' is just a polite way of saying 'we couldn't afford to hire two people.'",
-  "author": "Unknown",
-  "author_slug": "unknown",
-  "source": "Dev Twitter",
+  "text": "Your hero section doesn't need a video background. Nobody is on your landing page for the cinematography.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "funny",
-    "career"
+    "design",
+    "marketing"
   ],
   "tags": [
-    "full-stack",
-    "hiring",
-    "startups"
+    "hero",
+    "video"
   ],
   "grug_level": 4,
-  "spiciness": 3
+  "spiciness": 3,
+  "id": "based-your-hero-section-doesnt",
+  "source": "Community sourced"
 }

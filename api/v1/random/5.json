@@ -1,17 +1,17 @@
 {
-  "text": "Your product's ecosystem is your moat. The more integrations, the harder to leave.",
+  "text": "Data is the new oil. But like oil, it's useless until you refine it.",
   "author": "based",
   "author_slug": "based",
   "categories": [
     "business",
-    "saas"
+    "engineering"
   ],
   "tags": [
-    "moat",
-    "integrations"
+    "data",
+    "value"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-your-products-ecosystem-is",
+  "id": "based-data-is-the-new",
   "source": "Community sourced"
 }

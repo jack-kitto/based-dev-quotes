@@ -1,17 +1,16 @@
 {
-  "text": "Simplicity is the ultimate sophistication.",
-  "author": "Leonardo da Vinci",
-  "author_slug": "davinci",
+  "text": "Your team should be able to challenge any decision, including the CEO's. If they can't, you have a dictatorship.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "wisdom",
-    "design"
+    "business"
   ],
   "tags": [
-    "simplicity",
-    "classic"
+    "culture",
+    "challenge"
   ],
-  "grug_level": 2,
-  "spiciness": 1,
-  "id": "davinci-simplicity-is-the-ultimate",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-your-team-should-be-834",
   "source": "Community sourced"
 }

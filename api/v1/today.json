@@ -1,18 +1,17 @@
 {
-  "text": "Your checkout page is where money goes to die if you add friction. Every extra field costs you 10% of conversions.",
+  "text": "The best meetings are the ones that don't happen. The second best are the ones that end early.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design",
-    "saas"
+    "productivity"
   ],
   "tags": [
-    "checkout",
-    "conversion"
+    "meetings",
+    "efficiency"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-your-checkout-page-is",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-the-best-meetings-are",
   "source": "Community sourced",
-  "_date": "2026-12-24"
+  "_date": "2026-12-25"
 }
