@@ -1,17 +1,16 @@
 {
-  "text": "Design is not just what it looks like and feels like. Design is how it works. And if it doesn't work, no amount of design saves it.",
+  "text": "The hardest part of SaaS isn't building the product. It's maintaining it while building the next version of it.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design",
-    "product"
+    "saas"
   ],
   "tags": [
-    "ux",
-    "functionality"
+    "maintenance",
+    "iteration"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-design-is-not-just",
+  "id": "based-the-hardest-part-of-331",
   "source": "Community sourced"
 }

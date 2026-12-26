@@ -1,17 +1,17 @@
 {
-  "text": "Why do Java developers wear glasses? Because they can't C#.",
+  "text": "If your CSS file is over 500 lines, you're either doing something wrong or you're building Bootstrap.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "shitpost"
+    "design",
+    "engineering"
   ],
   "tags": [
-    "java",
-    "csharp"
+    "css",
+    "complexity"
   ],
-  "grug_level": 2,
-  "spiciness": 1,
-  "id": "based-why-do-java-developers",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-if-your-css-file",
   "source": "Community sourced"
 }

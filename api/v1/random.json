@@ -1,18 +1,18 @@
 {
-  "text": "Your product's empty state is as important as its full state. Design for both.",
+  "text": "If you build exactly what the customer asked for, they'll complain it doesn't work the way they actually need it to.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design",
+    "users",
     "product"
   ],
   "tags": [
-    "empty-state",
-    "ux"
+    "requirements",
+    "expectations"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-your-products-empty-state",
+  "spiciness": 3,
+  "id": "based-if-you-build-exactly",
   "source": "Community sourced",
-  "_generated_at": "2026-12-25T04:53:19.979835+00:00"
+  "_generated_at": "2026-12-26T04:51:13.788676+00:00"
 }

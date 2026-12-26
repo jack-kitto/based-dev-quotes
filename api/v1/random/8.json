@@ -1,17 +1,16 @@
 {
-  "text": "The best way to improve your code is to delete half of it. Then delete half again.",
+  "text": "Freemium is a strategy for companies that are confident they can convert you. If you're not confident, it's just giving stuff away.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "wisdom"
+    "saas"
   ],
   "tags": [
-    "deletion",
-    "simplicity"
+    "freemium",
+    "conversion"
   ],
   "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-way-to-473",
+  "spiciness": 3,
+  "id": "based-freemium-is-a-strategy",
   "source": "Community sourced"
 }

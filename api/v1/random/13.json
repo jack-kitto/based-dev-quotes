@@ -1,16 +1,16 @@
 {
-  "text": "Your design system should fit in one file. If it doesn't, you've built a framework.",
+  "text": "You can't pour from an empty cup. Fill yours first.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design"
+    "productivity"
   ],
   "tags": [
-    "design-systems",
-    "simplicity"
+    "self-care",
+    "energy"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-your-design-system-should",
+  "grug_level": 2,
+  "spiciness": 1,
+  "id": "based-you-cant-pour-from",
   "source": "Community sourced"
 }

@@ -1,17 +1,16 @@
 {
-  "text": "Productivity is never an accident. It is always the result of commitment to excellence, intelligent planning, and focused effort.",
-  "author": "Paul J. Meyer",
-  "author_slug": "meyer",
+  "text": "The only real mistake is the one from which we learn nothing.",
+  "author": "Henry Ford",
+  "author_slug": "ford",
   "categories": [
-    "productivity",
     "wisdom"
   ],
   "tags": [
-    "planning",
-    "focus"
+    "mistakes",
+    "learning"
   ],
   "grug_level": 3,
   "spiciness": 1,
-  "id": "meyer-productivity-is-never-an",
+  "id": "ford-the-only-real-mistake",
   "source": "Community sourced"
 }
