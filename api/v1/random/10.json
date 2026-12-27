@@ -1,16 +1,17 @@
 {
-  "text": "The only real mistake is the one from which we learn nothing.",
-  "author": "Henry Ford",
-  "author_slug": "ford",
+  "text": "Nobody cares about your startup. They care about their problem. If your startup solves it, they'll care about you.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "wisdom"
+    "business",
+    "entrepreneur"
   ],
   "tags": [
-    "mistakes",
-    "learning"
+    "customer-focus",
+    "problem"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "ford-the-only-real-mistake",
+  "spiciness": 2,
+  "id": "based-nobody-cares-about-your",
   "source": "Community sourced"
 }

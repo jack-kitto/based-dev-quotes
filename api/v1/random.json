@@ -1,18 +1,17 @@
 {
-  "text": "If you build exactly what the customer asked for, they'll complain it doesn't work the way they actually need it to.",
+  "text": "A form with 3 fields converts at 70%. A form with 7 fields converts at 40%. Choose your fields wisely.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "users",
-    "product"
+    "design"
   ],
   "tags": [
-    "requirements",
-    "expectations"
+    "forms",
+    "conversion"
   ],
   "grug_level": 3,
-  "spiciness": 3,
-  "id": "based-if-you-build-exactly",
+  "spiciness": 2,
+  "id": "based-a-form-with-3",
   "source": "Community sourced",
-  "_generated_at": "2026-12-26T04:51:13.788676+00:00"
+  "_generated_at": "2026-12-27T04:38:54.022837+00:00"
 }

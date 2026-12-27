@@ -1,16 +1,17 @@
 {
-  "text": "You can't pour from an empty cup. Fill yours first.",
+  "text": "The real productivity hack is caring less about productivity hacks and more about the work.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "productivity"
+    "productivity",
+    "wisdom"
   ],
   "tags": [
-    "self-care",
-    "energy"
+    "meta",
+    "focus"
   ],
-  "grug_level": 2,
-  "spiciness": 1,
-  "id": "based-you-cant-pour-from",
+  "grug_level": 3,
+  "spiciness": 3,
+  "id": "based-the-real-productivity-hack",
   "source": "Community sourced"
 }

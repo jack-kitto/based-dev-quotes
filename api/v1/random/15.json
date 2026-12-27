@@ -1,16 +1,17 @@
 {
-  "text": "If your test suite takes more than 5 minutes, people won't run it. If people don't run it, it doesn't exist.",
+  "text": "Feature requests are just customers telling you what they think they want. Usage data tells you what they actually want.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering"
+    "saas",
+    "product"
   ],
   "tags": [
-    "testing",
-    "developer-experience"
+    "feature-requests",
+    "data"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-if-your-test-suite",
+  "id": "based-feature-requests-are-just",
   "source": "Community sourced"
 }

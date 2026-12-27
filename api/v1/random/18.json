@@ -1,19 +1,18 @@
 {
-  "id": "meetings-email",
-  "text": "This meeting could have been an email. That email could have been a Slack message. That Slack message could have been nothing.",
+  "id": "revenue-vanity-profit-sanity",
+  "text": "Revenue is vanity, profit is sanity, cash is reality.",
   "author": "Unknown",
   "author_slug": "unknown",
-  "source": "Corporate dev culture",
+  "source": "Business proverb",
   "categories": [
-    "funny",
-    "suffering"
+    "founder",
+    "indie-hacker"
   ],
   "tags": [
-    "meetings",
-    "email",
-    "slack",
-    "productivity"
+    "revenue",
+    "profit",
+    "cash-flow"
   ],
-  "grug_level": 5,
-  "spiciness": 3
+  "grug_level": 3,
+  "spiciness": 1
 }
