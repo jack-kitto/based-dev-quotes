@@ -1,17 +1,16 @@
 {
-  "text": "The best color palette for a SaaS is your brand color plus gray. Everything else is decoration.",
+  "text": "The best meetings are the ones that don't happen. The second best are the ones that end early.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "design",
-    "saas"
+    "productivity"
   ],
   "tags": [
-    "color",
-    "simplicity"
+    "meetings",
+    "efficiency"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-best-color-palette",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-the-best-meetings-are",
   "source": "Community sourced"
 }

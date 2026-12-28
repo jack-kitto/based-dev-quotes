@@ -1,19 +1,19 @@
 {
-  "id": "spolsky-rewrite",
-  "text": "The single worst strategic mistake that any software company can make: rewrite the code from scratch.",
-  "author": "Joel Spolsky",
-  "author_slug": "spolsky",
-  "source": "Things You Should Never Do, Part I, 2000",
+  "id": "node-modules-black-hole",
+  "text": "The heaviest objects in the universe: neutron stars, black holes, and node_modules.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Dev Twitter / memes",
   "categories": [
-    "wisdom",
-    "suffering"
+    "funny",
+    "shitpost"
   ],
   "tags": [
-    "rewrite",
-    "legacy-code",
-    "strategy",
-    "classic"
+    "node-modules",
+    "npm",
+    "javascript",
+    "dependencies"
   ],
   "grug_level": 4,
-  "spiciness": 3
+  "spiciness": 2
 }

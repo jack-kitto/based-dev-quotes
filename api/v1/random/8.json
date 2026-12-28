@@ -1,17 +1,18 @@
 {
-  "text": "The function of good software is to make the complex appear to be simple.",
-  "author": "Grady Booch",
-  "author_slug": "booch",
+  "id": "atwood-any-application",
+  "text": "Any application that can be written in JavaScript, will eventually be written in JavaScript.",
+  "author": "Jeff Atwood",
+  "author_slug": "atwood",
+  "source": "Atwood's Law, 2007",
   "categories": [
-    "engineering",
-    "wisdom"
+    "funny",
+    "tools"
   ],
   "tags": [
-    "simplicity",
-    "abstraction"
+    "javascript",
+    "inevitability",
+    "classic"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "booch-the-function-of-good",
-  "source": "Community sourced"
+  "spiciness": 2
 }

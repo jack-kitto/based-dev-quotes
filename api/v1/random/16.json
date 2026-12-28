@@ -1,17 +1,18 @@
 {
-  "text": "The worst part about being a senior developer isn't the complexity. It's knowing that the simple solution you proposed was right all along.",
-  "author": "based",
-  "author_slug": "based",
+  "id": "martin-legacy-code",
+  "text": "Legacy code is simply code without tests.",
+  "author": "Michael Feathers",
+  "author_slug": "feathers",
+  "source": "Working Effectively with Legacy Code, 2004",
   "categories": [
-    "engineering",
-    "wisdom"
+    "wisdom",
+    "debugging"
   ],
   "tags": [
-    "senior",
-    "simplicity"
+    "legacy-code",
+    "testing",
+    "definition"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-the-worst-part-about",
-  "source": "Community sourced"
+  "grug_level": 2,
+  "spiciness": 2
 }
