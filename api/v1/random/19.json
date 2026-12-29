@@ -1,16 +1,18 @@
 {
-  "text": "Leadership is not about being in charge. It's about taking care of those in your charge.",
-  "author": "Simon Sinek",
-  "author_slug": "sinek",
+  "id": "martin-legacy-code",
+  "text": "Legacy code is simply code without tests.",
+  "author": "Michael Feathers",
+  "author_slug": "feathers",
+  "source": "Working Effectively with Legacy Code, 2004",
   "categories": [
-    "business"
+    "wisdom",
+    "debugging"
   ],
   "tags": [
-    "leadership",
-    "care"
+    "legacy-code",
+    "testing",
+    "definition"
   ],
-  "grug_level": 3,
-  "spiciness": 1,
-  "id": "sinek-leadership-is-not-about",
-  "source": "Community sourced"
+  "grug_level": 2,
+  "spiciness": 2
 }
