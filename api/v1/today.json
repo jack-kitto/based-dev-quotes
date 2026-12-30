@@ -1,17 +1,17 @@
 {
-  "text": "Every business is a bet on the future. The best bets are the ones where you're building the future you're betting on.",
+  "text": "Your SaaS should work offline. Not because everyone needs offline, but because 'no internet' happens to everyone.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "saas"
   ],
   "tags": [
-    "bet",
-    "future"
+    "offline",
+    "resilience"
   ],
   "grug_level": 3,
   "spiciness": 2,
-  "id": "based-every-business-is-a",
+  "id": "based-your-saas-should-work-761",
   "source": "Community sourced",
-  "_date": "2026-12-29"
+  "_date": "2026-12-30"
 }

@@ -1,17 +1,18 @@
 {
-  "text": "Success usually comes to those who are too busy to be looking for it.",
-  "author": "Henry David Thoreau",
-  "author_slug": "thoreau",
+  "text": "Good design is as little design as possible. Less, but better.",
+  "author": "Dieter Rams",
+  "author_slug": "rams",
   "categories": [
+    "design",
     "wisdom"
   ],
   "tags": [
-    "success",
-    "busyness"
+    "simplicity",
+    "minimalism"
   ],
   "grug_level": 3,
   "spiciness": 1,
-  "id": "thoreau-success-usually-comes-to",
+  "id": "rams-good-design-is-as",
   "source": "Community sourced",
-  "_generated_at": "2026-12-29T06:09:26.748967+00:00"
+  "_generated_at": "2026-12-30T05:14:42.302144+00:00"
 }

@@ -1,18 +1,18 @@
 {
-  "id": "grug-type-system",
-  "text": "grug very impressed with type systems when young grug. type systems shiny and wonderful. then grug mass mass if/else on union type and mass mass casting everywhere and grug not mass impressed anymore.",
-  "author": "The Grug Brained Developer",
-  "author_slug": "grug",
-  "source": "The Grug Brained Developer",
-  "source_url": "https://grugbrain.dev/",
+  "id": "shipping-beats-perfection",
+  "text": "Shipping beats perfection. Every time. No exceptions. Ship the ugly thing.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Indie hacker culture",
   "categories": [
-    "grug",
-    "shitpost"
+    "indie-hacker",
+    "shipping"
   ],
   "tags": [
-    "types",
-    "complexity"
+    "shipping",
+    "perfection",
+    "mvp"
   ],
   "grug_level": 5,
-  "spiciness": 3
+  "spiciness": 2
 }
