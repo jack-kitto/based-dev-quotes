@@ -1,18 +1,17 @@
 {
-  "text": "Good design is as little design as possible. Less, but better.",
-  "author": "Dieter Rams",
-  "author_slug": "rams",
+  "text": "Your marketing budget should be proportional to your product's quality. Great products need less marketing.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "design",
-    "wisdom"
+    "marketing"
   ],
   "tags": [
-    "simplicity",
-    "minimalism"
+    "budget",
+    "quality"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "rams-good-design-is-as",
+  "spiciness": 2,
+  "id": "based-your-marketing-budget-should",
   "source": "Community sourced",
-  "_generated_at": "2026-12-30T05:14:42.302144+00:00"
+  "_generated_at": "2026-12-31T05:17:35.850473+00:00"
 }

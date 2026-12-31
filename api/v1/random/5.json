@@ -1,18 +1,18 @@
 {
-  "id": "shipping-beats-perfection",
-  "text": "Shipping beats perfection. Every time. No exceptions. Ship the ugly thing.",
+  "id": "fix-bug-introduce-three",
+  "text": "Fixing one bug and introducing three more is called job security.",
   "author": "Unknown",
   "author_slug": "unknown",
-  "source": "Indie hacker culture",
+  "source": "Dev Twitter",
   "categories": [
-    "indie-hacker",
-    "shipping"
+    "funny",
+    "debugging"
   ],
   "tags": [
-    "shipping",
-    "perfection",
-    "mvp"
+    "bugs",
+    "job-security",
+    "entropy"
   ],
-  "grug_level": 5,
+  "grug_level": 4,
   "spiciness": 2
 }
