@@ -1,16 +1,16 @@
 {
-  "text": "Your team's performance is a reflection of your leadership. If they're failing, look in the mirror.",
+  "text": "Every production database needs a backup. Every backup needs a test. Every test needs a schedule.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "business"
+    "engineering"
   ],
   "tags": [
-    "leadership",
-    "accountability"
+    "backups",
+    "reliability"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-your-teams-performance-is",
+  "grug_level": 3,
+  "spiciness": 1,
+  "id": "based-every-production-database-needs",
   "source": "Community sourced"
 }

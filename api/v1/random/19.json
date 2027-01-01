@@ -1,17 +1,19 @@
 {
-  "text": "Simplicity is the ultimate sophistication.",
-  "author": "Leonardo da Vinci",
-  "author_slug": "davinci",
+  "id": "saas-idea-validation",
+  "text": "Your SaaS idea is probably a spreadsheet. Ship the spreadsheet first.",
+  "author": "Unknown",
+  "author_slug": "unknown",
+  "source": "Indie hacker Twitter",
   "categories": [
-    "wisdom",
-    "design"
+    "indie-hacker",
+    "shipping"
   ],
   "tags": [
-    "simplicity",
-    "classic"
+    "saas",
+    "mvp",
+    "spreadsheet",
+    "validation"
   ],
-  "grug_level": 2,
-  "spiciness": 1,
-  "id": "davinci-simplicity-is-the-ultimate",
-  "source": "Community sourced"
+  "grug_level": 5,
+  "spiciness": 3
 }

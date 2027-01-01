@@ -1,18 +1,17 @@
 {
-  "id": "fix-bug-introduce-three",
-  "text": "Fixing one bug and introducing three more is called job security.",
-  "author": "Unknown",
-  "author_slug": "unknown",
-  "source": "Dev Twitter",
+  "text": "Innovation is saying no to a thousand things.",
+  "author": "Steve Jobs",
+  "author_slug": "jobs",
   "categories": [
-    "funny",
-    "debugging"
+    "business",
+    "wisdom"
   ],
   "tags": [
-    "bugs",
-    "job-security",
-    "entropy"
+    "innovation",
+    "focus"
   ],
-  "grug_level": 4,
-  "spiciness": 2
+  "grug_level": 3,
+  "spiciness": 1,
+  "id": "jobs-innovation-is-saying-no",
+  "source": "Community sourced"
 }
