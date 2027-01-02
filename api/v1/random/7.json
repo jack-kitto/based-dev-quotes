@@ -1,17 +1,17 @@
 {
-  "text": "Your first job teaches you skills. Your second teaches you politics. Your third teaches you which one matters more.",
+  "text": "The difference between a senior and a junior dev isn't knowledge. It's knowing which shortcuts will haunt you later.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "productivity",
+    "engineering",
     "wisdom"
   ],
   "tags": [
-    "career",
-    "politics"
+    "experience",
+    "shortcuts"
   ],
-  "grug_level": 4,
-  "spiciness": 3,
-  "id": "based-your-first-job-teaches",
+  "grug_level": 3,
+  "spiciness": 2,
+  "id": "based-the-difference-between-a",
   "source": "Community sourced"
 }

@@ -1,16 +1,17 @@
 {
-  "text": "Failure is not the opposite of success. It's part of it.",
-  "author": "Arianna Huffington",
-  "author_slug": "huffington",
+  "text": "Every line of code is a liability. Every feature is a bet. Every deploy is a risk. Ship accordingly.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
+    "engineering",
     "wisdom"
   ],
   "tags": [
-    "failure",
-    "success"
+    "risk",
+    "shipping"
   ],
   "grug_level": 3,
-  "spiciness": 1,
-  "id": "huffington-failure-is-not-the",
+  "spiciness": 2,
+  "id": "based-every-line-of-code",
   "source": "Community sourced"
 }

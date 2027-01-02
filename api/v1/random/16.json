@@ -1,18 +1,17 @@
 {
-  "id": "dijkstra-humble-programmer",
-  "text": "The competent programmer is fully aware of the strictly limited size of his own skull; therefore he approaches the programming task in full humility.",
-  "author": "Edsger W. Dijkstra",
-  "author_slug": "dijkstra",
-  "source": "The Humble Programmer, 1972 Turing Award Lecture",
+  "text": "The best SaaS feature request is the one you can implement in an afternoon and charge for monthly.",
+  "author": "based",
+  "author_slug": "based",
   "categories": [
-    "wisdom",
-    "grug"
+    "saas",
+    "indie-hacker"
   ],
   "tags": [
-    "humility",
-    "competence",
-    "classic"
+    "features",
+    "roi"
   ],
   "grug_level": 4,
-  "spiciness": 1
+  "spiciness": 3,
+  "id": "based-the-best-saas-feature",
+  "source": "Community sourced"
 }

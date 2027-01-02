@@ -1,17 +1,16 @@
 {
-  "text": "Rollback is not a failure. Rollback is a feature. Use it.",
+  "text": "Your to-do list isn't a productivity tool. It's a guilt collection. Delete it and do the one thing that matters.",
   "author": "based",
   "author_slug": "based",
   "categories": [
-    "engineering",
-    "devops"
+    "productivity"
   ],
   "tags": [
-    "rollback",
-    "safety"
+    "todo",
+    "focus"
   ],
-  "grug_level": 3,
-  "spiciness": 2,
-  "id": "based-rollback-is-not-a",
+  "grug_level": 4,
+  "spiciness": 3,
+  "id": "based-your-todo-list-isnt",
   "source": "Community sourced"
 }
